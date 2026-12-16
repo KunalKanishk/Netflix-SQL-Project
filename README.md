@@ -113,4 +113,4 @@ An exploratory data analysis (EDA) of Netflix's content catalogue using **MySQL*
 **Kanishk**
 B.Com (Programme), University of Delhi
 Email: kanishk041226@gmail.com
-LinkedIn: [add your LinkedIn URL]
+
